@@ -32,6 +32,7 @@
 | [0486-predict-the-winner](https://github.com/yakin1230/Leetcode/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/yakin1230/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/yakin1230/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [2104-sum-of-subarray-ranges](https://github.com/yakin1230/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
 | [2681-power-of-heroes](https://github.com/yakin1230/Leetcode/tree/master/2681-power-of-heroes) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/yakin1230/Leetcode/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3731-find-missing-elements](https://github.com/yakin1230/Leetcode/tree/master/3731-find-missing-elements) |
@@ -67,6 +68,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/yakin1230/Leetcode/tree/master/0020-valid-parentheses) |
+| [2104-sum-of-subarray-ranges](https://github.com/yakin1230/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
 ## Recursion
 |  |
 | ------- |
@@ -113,4 +115,8 @@
 |  |
 | ------- |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/yakin1230/Leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/yakin1230/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
