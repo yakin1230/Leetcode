@@ -11,6 +11,7 @@
 | [0342-power-of-four](https://github.com/yakin1230/Leetcode/tree/master/0342-power-of-four) |
 | [0486-predict-the-winner](https://github.com/yakin1230/Leetcode/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/yakin1230/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
+| [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/yakin1230/Leetcode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [2681-power-of-heroes](https://github.com/yakin1230/Leetcode/tree/master/2681-power-of-heroes) |
 | [3536-maximum-product-of-two-digits](https://github.com/yakin1230/Leetcode/tree/master/3536-maximum-product-of-two-digits) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/yakin1230/Leetcode/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
