@@ -7,6 +7,7 @@
 | [0002-add-two-numbers](https://github.com/yakin1230/Leetcode/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/yakin1230/Leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/yakin1230/Leetcode/tree/master/0009-palindrome-number) |
+| [0319-bulb-switcher](https://github.com/yakin1230/Leetcode/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/yakin1230/Leetcode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/yakin1230/Leetcode/tree/master/0342-power-of-four) |
 | [0486-predict-the-winner](https://github.com/yakin1230/Leetcode/tree/master/0486-predict-the-winner) |
@@ -124,4 +125,8 @@
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/yakin1230/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/yakin1230/Leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
