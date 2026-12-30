@@ -36,6 +36,7 @@
 | [0628-maximum-product-of-three-numbers](https://github.com/yakin1230/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0977-squares-of-a-sorted-array](https://github.com/yakin1230/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/yakin1230/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/yakin1230/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/yakin1230/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
 | [2681-power-of-heroes](https://github.com/yakin1230/Leetcode/tree/master/2681-power-of-heroes) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/yakin1230/Leetcode/tree/master/3471-find-the-largest-almost-missing-integer) |
@@ -60,6 +61,7 @@
 | [0344-reverse-string](https://github.com/yakin1230/Leetcode/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/yakin1230/Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0709-to-lower-case](https://github.com/yakin1230/Leetcode/tree/master/0709-to-lower-case) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/yakin1230/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/yakin1230/Leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/yakin1230/Leetcode/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/yakin1230/Leetcode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
@@ -89,6 +91,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/yakin1230/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/yakin1230/Leetcode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/yakin1230/Leetcode/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3731-find-missing-elements](https://github.com/yakin1230/Leetcode/tree/master/3731-find-missing-elements) |
@@ -129,4 +132,8 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/yakin1230/Leetcode/tree/master/0319-bulb-switcher) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/yakin1230/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
